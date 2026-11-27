@@ -12,6 +12,7 @@ pub enum Language {
     #[default]
     System,
     English,
+    Arabic,
     Azerbaijani,
     German,
     French,
@@ -28,6 +29,7 @@ impl Language {
     pub const OPTIONS: &[Self] = &[
         Self::System,
         Self::English,
+        Self::Arabic,
         Self::Azerbaijani,
         Self::German,
         Self::French,
@@ -44,6 +46,7 @@ impl Language {
         match self {
             Self::System => "system",
             Self::English => "en",
+            Self::Arabic => "ar",
             Self::Azerbaijani => "az",
             Self::German => "de",
             Self::French => "fr",
@@ -61,6 +64,7 @@ impl Language {
         match self {
             Self::System => "System",
             Self::English => "English",
+            Self::Arabic => "العربية",
             Self::Azerbaijani => "Azərbaycanca",
             Self::German => "Deutsch",
             Self::French => "Français",
